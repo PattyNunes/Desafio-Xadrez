@@ -1,0 +1,78 @@
+
+# Batalha Naval com Habilidades Especiais
+
+Bem-vindo ao Batalha Naval com Habilidades Especiais! Uma versão mais legal do clássico Batalha Naval, feito em Java, rodando no terminal. Fora a estratégia de sempre de achar e afundar os navios inimigos, esse jogo tem uma parada tática massa, tipo um sistema de energia e umas habilidades especiais bem loucas.
+
+## Uma geralzona do jogo
+
+Dois jogadores vão duelar num tabuleiro 10x10. A parada é afundar todos os 10 navios do oponente primeiro. Mas tem algo a mais aqui, saca? Além do ataque normal, os jogadores juntam energia pra soltar ataques especiais em área, tipo mudando tudo na partida.
+
+---
+
+## Como que joga?
+
+### 1. Começando a parada
+
+- Nomes dos Jogadores: O jogo pede o nome dos dois jogadores pra começar.
+- Colocando os navios: Cada jogador coloca a sua frota de 10 navios em segredo, beleza? Vc vai falar:
+- Posição Inicial (x y): A coordenada da "ponta" do navio, `x` a linha (0-9) e `y` a coluna (0-9).
+- Direção: `0` pra horizontal (o navio vai pra direita) e `1` pra vertical (o navio desce).
+Atenção: Os navios não podem sair do tabuleiro, nem se sobreporem. Se a posição for inválida, o jogo vai pedir pra você tentar novamente.
+
+### 2. O Turno do Jogo
+
+A cada turno, tu tem duas opções:
+
+1. Ataque Normal: Um tiro singelo numa coordenada específica, custa 0 de energia.
+2. Usar Habilidade Especial: Um ataque bem forte em área que gasta energia.
+
+---
+
+## O Sistema de Energia
+
+A energia é o principal recurso pra usar as habilidades especiais.
+
+Energia Inicial: Cada jogador começa com 10 pontos de energia.
+Ganho de Energia: Você ganha 1 ponto de energia sozinho, no fim do seu turno, tendo você acertado um navio ou não.
+Limite de Energia: O máximo de energia que um jogador consegue acumular é 15 pontos.
+
+Administrar a energia é essencial pra vencer. Gastar tudo de uma vez, pode te deixar fraco, enquanto guardar demais, pode dar a vantagem ao seu oponente.
+
+---
+
+## Habilidades Especiais
+
+As habilidades especiais permitem atacar várias coordenadas de uma vez, contudo, elas consomem energia. Ao escolher usar uma habilidade, você vai ver uma lista das opções disponíveis e o status delas (se você tem energia suficiente ou não).
+### Habilidades Disponíveis:
+
+#### 1. Ataque em Cone
+- Custo 3 de Energia
+- Dano 1 por célula
+- Área de Efeito Lança um ataque em forma de cone da origem, essa área cresce com a distância. É uma habilidade direcional, pois, precisa de uma direção:
+- `0`: Norte para cima
+- `1`: Leste para a direita
+- `2`: Sul para baixo
+- `3`: Oeste para a esquerda
+- Uso Tático Perfeito pra "limpar" uma boa área suspeita numa direção específica, ou dar cabo em navios já bem avariados.
+
+#### 2. Ataque em Cruz
+- Custo 2 de Energia
+- Dano 1 por célula
+- Área de Efeito Atinge uma linha horizontal e vertical da origem, montando uma cruz.
+- Uso Tático É o ideal quando a suspeita tá forte numa coordenada, mas não sabe se o navio tá na horizontal ou vertical, tá? Aumenta as chances de acertar em volta de um ponto.
+
+#### 3. Ataque Octaédrico
+- Custo 4 de Energia
+- Dano 2 por célula dano dobrado
+- Área de Efeito Um ataque potente em forma de losango ou diamante, ao redor da origem.
+- Uso Tático: Esta, a abilidade suprema, caríssima. Use-a para causar dano massivo num espaço confinado, imaginando que navios - ou uma nau capitânia - se acotovelem lá.
+
+---
+
+## Compilando e Rodando
+
+Primeiramente, o JDK (Java Development Kit) no seu sistema é necessário.
+
+1. Pegue o Repositório (Clone) ou Baixe
+
+
